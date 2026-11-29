@@ -16,21 +16,21 @@ This course repository contains comprehensive materials organized into two diffe
 - **Introduction to AI** (`01_introduction/`): 
   - Linear model training 
   - Complex function fitting exercises
-- **Predictive Maintenance** (`02_predictive_maintenance/`):
+- **Predictive Maintenance** (`04_predictive_maintenance/`):
   - Supervised classification techniques
-  - [AI4I 2020 machine failure classification](./notebooks/02_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb): class imbalance, ROC/PR curves and cost-based thresholds ([quiz](./notebooks/02_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification_quiz.md))
+  - [AI4I 2020 machine failure classification](./notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb): class imbalance, ROC/PR curves and cost-based thresholds ([quiz](./notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification_quiz.md))
   - Unsupervised anomaly detection
   - Overfitting prevention strategies
   - Feature selection methods
   - Complete supervised classification application
-  - [NASA C-MAPSS remaining useful life prediction](./notebooks/02_predictive_maintenance/06_remaining_useful_life/n18_cmapss_rul_prediction.ipynb): feature-based MLP, 1D-CNN and LSTM models ([quiz](./notebooks/02_predictive_maintenance/06_remaining_useful_life/n18_cmapss_rul_prediction_quiz.md))
-- **Steel Defects Classification** (`03_steel_defects_classification/`):
-  - P6 (I): binary and multiclass classification and data augmentation with the NEU surface defect dataset ([quiz](./notebooks/03_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md))
-  - P6 (II): [ResNet18 transfer learning and fine-tuning](./notebooks/03_steel_defects_classification/n17_steel_defect_neu_finetuning_resnet18.ipynb) ([quiz](./notebooks/03_steel_defects_classification/n17_steel_defect_neu_finetuning_quiz.md))
-- **Reinforcement Learning** (`07_reinforcement_learning/`):
-  - Q-learning tutorial with grid robot
-  - Lunar Lander deep Q-learning (DQN) with pre-trained weights
-  - [Cart-pole: RL (DQN) vs. classical control (PID, LQR)](./notebooks/07_reinforcement_learning/n19_cartpole_rl_vs_control.ipynb) ([quiz](./notebooks/07_reinforcement_learning/n19_cartpole_rl_vs_control_quiz.md))
+  - [NASA C-MAPSS remaining useful life prediction](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb): feature-based MLP, 1D-CNN and LSTM models ([quiz](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction_quiz.md))
+- **Steel Defects Classification** (`06_steel_defects_classification/`):
+  - P6 (I): binary and multiclass classification and data augmentation with the NEU surface defect dataset ([quiz](./notebooks/06_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md))
+  - P6 (I): [ResNet18 transfer learning and fine-tuning](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) ([quiz](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_quiz.md))
+- **Reinforcement Learning** (`06_reinforcement_learning/`):
+  - P6 (II): Q-learning tutorial with grid robot
+  - P6 (II): Lunar Lander deep Q-learning (DQN) with pre-trained weights
+  - P6 (II): [Cart-pole: RL (DQN) vs. classical control (PID, LQR)](./notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control.ipynb) ([quiz](./notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control_quiz.md))
   - A quiz for every notebook
 
 ### 🛠️ **Source Code** (`src/`)
@@ -41,7 +41,7 @@ This course repository contains comprehensive materials organized into two diffe
 
 ### 💾 **Data** (`data/`)
 - ECG datasets for biomedical signal processing
-- Exercises 6 and 7 automatically join the two ECG zip fragments and extract `data/ecg/cut_pub_4sec.mat` on first use. Alternatively, run `python -m src.utils.prepare_ecg_data` from the repository root. In Colab, clone the repository first, change to its root with `%cd`, and run `!python -m src.utils.prepare_ecg_data`. Existing extracted data is reused; allow disk space for the archive and extracted file.
+- Exercises 4 and 5 automatically join the two ECG zip fragments and extract `data/ecg/cut_pub_4sec.mat` on first use. Alternatively, run `python -m src.utils.prepare_ecg_data` from the repository root. In Colab, clone the repository first, change to its root with `%cd`, and run `!python -m src.utils.prepare_ecg_data`. Existing extracted data is reused; allow disk space for the archive and extracted file.
 
 ### 📋 **Configuration Files**
 - `pyproject.toml`: Python project configuration
@@ -55,24 +55,24 @@ This course repository contains comprehensive materials organized into two diffe
 | Python basics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/00_python_basics/n00_python_basics_introduction.ipynb) |
 | Linear model training | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/01_introduction/n01_linear_model_training.ipynb) |
 | Complex function fitting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/01_introduction/n02_complex_function_fitting.ipynb) |
-| Classification tutorial | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/01_supervised_classification/n03_classification_tutorial.ipynb) |
-| AI4I machine failure classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb) |
-| K-means clustering | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/02_unsupervised_anomaly/n04_kmeans_clustering_tutorial.ipynb) |
-| Simple 2D anomaly detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/02_unsupervised_anomaly/n05_simple_2d_anomaly_detection.ipynb) |
-| Anomaly detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/02_unsupervised_anomaly/n06_anomaly_detection_tutorial.ipynb) |
-| Overfitting and underfitting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/03_overfitting/n08_overfitting_underfitting_demo_sin.ipynb) |
-| PCA in 2D | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/04_feature_selection/n09_pca_2d_demonstration.ipynb) |
-| PCA demonstration | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/04_feature_selection/n09_pca_demonstration.ipynb) |
-| Synthetic wine quality classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_clf.ipynb) |
-| Synthetic wine quality regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/05_supervised_classification_app/n11_wine_quality_reg.ipynb) |
-| C-MAPSS remaining useful life prediction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/02_predictive_maintenance/06_remaining_useful_life/n18_cmapss_rul_prediction.ipynb) |
-| NEU binary classification (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/03_steel_defects_classification/n12_steel_defect_neu_binary.ipynb) |
-| NEU multiclass classification (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/03_steel_defects_classification/n13_steel_defect_neu_multiclass.ipynb) |
-| NEU data augmentation (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/03_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) |
-| NEU ResNet18 fine-tuning (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/03_steel_defects_classification/n17_steel_defect_neu_finetuning_resnet18.ipynb) |
-| Grid robot Q-learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/07_reinforcement_learning/n15_grid_robot_qlearning_tutorial_training_process.ipynb) |
-| Lunar Lander reinforcement learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/07_reinforcement_learning/n16_lunar_lander_reinforcement_learning.ipynb) |
-| Cart-pole: RL vs. PID/LQR | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/07_reinforcement_learning/n19_cartpole_rl_vs_control.ipynb) |
+| Classification tutorial | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/01_supervised_classification/n03_classification_tutorial.ipynb) |
+| AI4I machine failure classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb) |
+| K-means clustering | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n04_kmeans_clustering_tutorial.ipynb) |
+| Simple 2D anomaly detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n05_simple_2d_anomaly_detection.ipynb) |
+| Anomaly detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n06_anomaly_detection_tutorial.ipynb) |
+| Overfitting and underfitting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/03_overfitting/n07_overfitting_underfitting_demo_sin.ipynb) |
+| PCA in 2D | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_2d_demonstration.ipynb) |
+| PCA demonstration | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_demonstration.ipynb) |
+| Synthetic wine quality classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n09_wine_quality_clf.ipynb) |
+| Synthetic wine quality regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg.ipynb) |
+| C-MAPSS remaining useful life prediction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb) |
+| NEU binary classification (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n12_steel_defect_neu_binary.ipynb) |
+| NEU multiclass classification (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n13_steel_defect_neu_multiclass.ipynb) |
+| NEU data augmentation (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) |
+| NEU ResNet18 fine-tuning (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) |
+| Grid robot Q-learning (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n16_grid_robot_qlearning_tutorial_training_process.ipynb) |
+| Lunar Lander reinforcement learning (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n17_lunar_lander_reinforcement_learning.ipynb) |
+| Cart-pole: RL vs. PID/LQR (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control.ipynb) |
 
 Complete and submit the quizzes (`.md`) as you would when working locally.
 

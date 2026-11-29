@@ -1,4 +1,4 @@
-# Carro-péndulo: RL frente a control clásico (n19) - Cuestionario de evaluación
+# Carro-péndulo: RL frente a control clásico (n18) - Cuestionario de evaluación
 
 - **Grupo:** ________________________________
 - **Nombres:** ________________________________
@@ -11,10 +11,10 @@ Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifr
 ## Información
 - **Fecha**: ________________________________
 - **Asignatura**: Aplicaciones de la IA para Control Industrial
-- **Notebook**: n19 - Carro-péndulo: aprendizaje por refuerzo (DQN) frente a PID y LQR
+- **Notebook**: n18 - Carro-péndulo: aprendizaje por refuerzo (DQN) frente a PID y LQR
 
 ## 📋 Instrucciones
-Ejecutad `n19_cartpole_rl_vs_control.ipynb` completo con `QUICK_RUN = False`. Las preguntas de la sección 3 piden que activéis uno o más ejercicios (`RUN_... = True`). En las preguntas de opción múltiple, elegid una opción **y justificadla** con una frase.
+Ejecutad `n18_cartpole_rl_vs_control.ipynb` completo con `QUICK_RUN = False`. Las preguntas de la sección 3 piden que activéis uno o más ejercicios (`RUN_... = True`). En las preguntas de opción múltiple, elegid una opción **y justificadla** con una frase.
 
 ---
 

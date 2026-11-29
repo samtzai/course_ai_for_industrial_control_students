@@ -1,4 +1,4 @@
-# Fine-Tuning for Steel Inspection with Few Images (n17) - Evaluation Questionnaire
+# Fine-Tuning for Steel Inspection with Few Images (n15) - Evaluation Questionnaire
 
 - **Grupo:** ________________________________
 - **Nombres:** ________________________________
@@ -11,10 +11,10 @@ Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifr
 ## Student Information
 - **Date**: ________________________________
 - **Course**: Applications of AI for Industrial Control
-- **Tutorial**: P6 (II) - Pre-trained ResNet18 (feature extractor and fine-tuning) vs. training from scratch on NEU
+- **Tutorial**: P6 (I) - Pre-trained ResNet18 (feature extractor and fine-tuning) vs. training from scratch on NEU
 
 ## 📋 Instructions
-Run `n17_steel_defect_neu_finetuning_resnet18.ipynb` completely (with a GPU if possible) with `QUICK_RUN = False`. If you had to change any parameter (epochs, image size...), say so. For multiple-choice questions, choose one option **and justify it**.
+Run `n15_steel_defect_neu_finetuning_resnet18.ipynb` completely (with a GPU if possible) with `QUICK_RUN = False`. If you had to change any parameter (epochs, image size...), say so. For multiple-choice questions, choose one option **and justify it**.
 
 ---
 

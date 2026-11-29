@@ -14,7 +14,7 @@ Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are 
 
 Develop a deep autoencoder model that can compress and decompress images from CIFAR-10 dataset
 
-1) Create an encoder-decoder architecture. For the encoder part, use the convolutional architecture from exercise_05
+1) Create an encoder-decoder architecture. For the encoder part, use the convolutional architecture from exercise_07
 2) Set the autoencoder loss
 3) Use the encoder and decoder to train and evaluate a model to compress and decompress images
 4) Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics (which are the ones that are needed?)

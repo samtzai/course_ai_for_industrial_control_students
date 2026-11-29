@@ -1,4 +1,4 @@
-# Exercise 6: Create a Deep Learning Model for defibrillation detection from ECG in PyTorch 
+# Exercise 6: Create a Deep Learning Model for image classification in PyTorch with CIFAR-10 dataset
 
 - **Group:** ________________________________
 - **Names:** ________________________________
@@ -9,22 +9,15 @@ Grading criterion: the main focus is on understanding the concepts and explainin
 Submit this report in `.md` format, not PDF, in a zip containing `src/` and `outs/`. Save the outputs for this exercise in `outs/exercise_06/`.
 
 Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are provided, they must adapt them to the task.
+
 ## Objective
 
-Develop a model that can classify defibrillation from ECG
+Develop a model that can classify images from CIFAR-10 dataset
 
-The dataset loader automatically joins the two tracked `data/ecg/cut_pub_4sec.zip.001`
-and `.002` fragments and extracts `data/ecg/cut_pub_4sec.mat` on first use.
-From the repository root, you can also prepare it explicitly with
-`python -m src.utils.prepare_ecg_data`. Existing `.mat` files are left untouched.
-In Colab, clone the repository first and run the same command from its root.
-
-First try a first model only with fully connected layers 
-Then try a second model with convolutional layers 
-
+First use a model with fully connected layers.
 Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics including a confusion matrix
 
-What are the conclusions?
+Use your results as the baseline for the convolutional model in exercise 7.
 
 ## Task Formalization
 
@@ -125,7 +118,7 @@ You can include a table stating the changed parameters and the obtained results 
 
 Please answer the following questions. Include graphs if necessary. Store the graphs in the `outs/exercise_06` folder.
 
-### What differences did you find between the previous model and this one?
+### What accuracy and recall did your fully connected model achieve, and what errors appear in your confusion matrix?
 
 ### Does the model generalize well to new data?
 

@@ -1,4 +1,4 @@
-# Exercise 5: Create a Deep Learning Model for image classification in PyTorch with CIFAR-10 dataset
+# Exercise 5: Create a Deep Learning Model for defibrillation detection from ECG in PyTorch 
 
 - **Group:** ________________________________
 - **Names:** ________________________________
@@ -9,15 +9,20 @@ Grading criterion: the main focus is on understanding the concepts and explainin
 Submit this report in `.md` format, not PDF, in a zip containing `src/` and `outs/`. Save the outputs for this exercise in `outs/exercise_05/`.
 
 Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are provided, they must adapt them to the task.
-
 ## Objective
 
-Develop a model that can classify images from CIFAR-10 dataset
+Develop a model that can classify defibrillation from ECG
 
-Train a model with convolutional layers and compare it with the fully connected model from exercise 4.
-Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics including a confusion matrix
+The dataset loader automatically joins the two tracked `data/ecg/cut_pub_4sec.zip.001`
+and `.002` fragments and extracts `data/ecg/cut_pub_4sec.mat` on first use.
+From the repository root, you can also prepare it explicitly with
+`python -m src.utils.prepare_ecg_data`. Existing `.mat` files are left untouched.
+In Colab, clone the repository first and run the same command from its root.
 
-Compare training with and without data augmentation using the same train and validation split. What do your results show?
+Try to create a model that can classify defibrillation from ECG but using LSTM or GRU and their combinations with CNNs.
+
+
+What are the conclusions?
 
 ## Task Formalization
 
@@ -118,7 +123,7 @@ You can include a table stating the changed parameters and the obtained results 
 
 Please answer the following questions. Include graphs if necessary. Store the graphs in the `outs/exercise_05` folder.
 
-### Compare your CNN accuracy, recall and confusion matrix with the fully connected model from exercise 4. What effect did augmentation have in your experiment?
+### What differences did you find between the previous model and this one?
 
 ### Does the model generalize well to new data?
 

@@ -1,4 +1,4 @@
-# Q-learning: robot en una rejilla 2D (n15) - Cuestionario de evaluación
+# Q-learning: robot en una rejilla 2D (n16) - Cuestionario de evaluación
 
 - **Grupo:** ________________________________
 - **Nombres:** ________________________________
@@ -11,7 +11,7 @@ Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifr
 ## Información
 - **Fecha**: ________________________________
 - **Asignatura**: Aplicaciones de la IA para Control Industrial
-- **Notebook**: n15 - Q-learning: un robot que aprende a moverse por una rejilla 2D
+- **Notebook**: n16 - Q-learning: un robot que aprende a moverse por una rejilla 2D
 
 ---
 

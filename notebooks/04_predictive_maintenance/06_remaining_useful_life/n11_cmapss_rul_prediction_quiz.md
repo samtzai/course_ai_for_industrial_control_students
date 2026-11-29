@@ -1,4 +1,4 @@
-# Remaining Useful Life with NASA C-MAPSS (n18) - Evaluation Questionnaire
+# Remaining Useful Life with NASA C-MAPSS (n11) - Evaluation Questionnaire
 
 - **Grupo:** ________________________________
 - **Nombres:** ________________________________
@@ -14,7 +14,7 @@ Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifr
 - **Tutorial**: RUL prediction on FD001: hand-crafted features + MLP vs. 1D-CNN vs. LSTM
 
 ## 📋 Instructions
-Run `n18_cmapss_rul_prediction.ipynb` completely with `QUICK_RUN = False`. When a question asks for numbers or figures, use **your** run.
+Run `n11_cmapss_rul_prediction.ipynb` completely with `QUICK_RUN = False`. When a question asks for numbers or figures, use **your** run.
 
 ---
 
