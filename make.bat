@@ -6,7 +6,7 @@ REM Available targets: install, train, format, lint, git-config
 if "%1"=="" (
     echo Available targets:
     echo   install    - Install dependencies and set up project
-    echo   train      - Train the model
+    echo   train      - Train the course project ^(src.project_2627^)
     echo   format     - Format code with ruff
     echo   lint       - Lint code with ruff
     echo   git-config - Configure git name, email and merge strategy
@@ -32,6 +32,7 @@ echo.
 echo ------------------ PROJECT READY ----------------------
 echo Activate env: .venv\Scripts\activate
 echo Train model: make.bat train
+echo   (trains the course project, src.project_2627)
 echo.
 goto :eof
 
@@ -56,7 +57,7 @@ echo Usage: make.bat git-config "Your Name" "your@email.com"
 goto :eof
 
 :train
-python -m src.train
+uv run python -m src.project_2627.train
 goto :eof
 
 :format
