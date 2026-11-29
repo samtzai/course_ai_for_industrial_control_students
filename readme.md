@@ -1,6 +1,6 @@
 # Artificial Intelligence Applied to Industrial Control 
 
-This repository is part of a course designed to provide students with the fundamental concepts and techniques of Artificial Intelligence (AI) currently used to solve real-world problems in Industrial Control which is lectured at the University of the Basque Country. 
+This repository is part of a course designed to provide students with the fundamental concepts and techniques of Artificial Intelligence (AI) currently used to solve real-world problems in Industrial Control, taught at the University of the Basque Country (UPV/EHU). 
 
 Developed by [Artzai Picon](https://github.com/samtzai)
 
@@ -29,12 +29,14 @@ This course repository contains comprehensive materials organized into two diffe
   - P6 (II): [ResNet18 transfer learning and fine-tuning](./notebooks/03_steel_defects_classification/n17_steel_defect_neu_finetuning_resnet18.ipynb) ([quiz](./notebooks/03_steel_defects_classification/n17_steel_defect_neu_finetuning_quiz.md))
 - **Reinforcement Learning** (`07_reinforcement_learning/`):
   - Q-learning tutorial with grid robot
-  - Lunar lander reinforcement learning implementation
-  - Pre-trained models and comprehensive quizzes
+  - Lunar Lander deep Q-learning (DQN) with pre-trained weights
+  - [Cart-pole: RL (DQN) vs. classical control (PID, LQR)](./notebooks/07_reinforcement_learning/n19_cartpole_rl_vs_control.ipynb) ([quiz](./notebooks/07_reinforcement_learning/n19_cartpole_rl_vs_control_quiz.md))
+  - A quiz for every notebook
 
 ### 🛠️ **Source Code** (`src/`)
 - Modular exercises (`exercise_01/` through `exercise_09/`)
-- Reusable utility functions and classes
+- Reusable utility functions and classes (`utils/`)
+- Course project (`project_2627/`): see [project.md](./src/project_2627/project.md)
 - Exercise outputs go in `outs/exercise_XX/` (not `out/`). Submit each exercise as a zip containing `src/` and `outs/`, with the report in Markdown (`.md`, not PDF).
 
 ### 💾 **Data** (`data/`)
@@ -44,7 +46,7 @@ This course repository contains comprehensive materials organized into two diffe
 ### 📋 **Configuration Files**
 - `pyproject.toml`: Python project configuration
 - `Makefile`: Build and automation scripts
-- `general_installation.md`: Platform-specific installation guides
+- `make.bat`: Windows equivalent of the Makefile
 
 ## Run in Google Colab
 
@@ -70,6 +72,7 @@ This course repository contains comprehensive materials organized into two diffe
 | NEU ResNet18 fine-tuning (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/03_steel_defects_classification/n17_steel_defect_neu_finetuning_resnet18.ipynb) |
 | Grid robot Q-learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/07_reinforcement_learning/n15_grid_robot_qlearning_tutorial_training_process.ipynb) |
 | Lunar Lander reinforcement learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/07_reinforcement_learning/n16_lunar_lander_reinforcement_learning.ipynb) |
+| Cart-pole: RL vs. PID/LQR | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/07_reinforcement_learning/n19_cartpole_rl_vs_control.ipynb) |
 
 Complete and submit the quizzes (`.md`) as you would when working locally.
 
@@ -96,7 +99,7 @@ On Linux, you can use the [Makefile](./Makefile) to create the environment.
    Close and reopen Terminal so `uv` is available on your `PATH`.
 4) Install a compatible Python version:
    ```bash
-   uv python install 3.11
+   uv python install 3.13
    ```
 
 #### Linux
@@ -118,12 +121,12 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ### CONFIGURE WINDOWS POLICIES
 
-In windows, if large directories are not allowed, change script policy in Powershell with admin rights:
+On Windows, if long paths are not enabled, enable them in PowerShell with admin rights:
 
 1) Open PowerShell with Administrative privileges (**Run as administrator**)
 2) Execute the following command to allow long paths:
 ```bash
-New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" ` -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force
+New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force
 ```
 3) Execute the following command in administrative rights powershell to allow script execution (**Run as administrator**)
 
@@ -163,7 +166,8 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
         ```
     - Alternatively, run the `git-config` target from the [Makefile](./Makefile) (Linux/macOS) or [make.bat](./make.bat) (Windows):
         ```bash
-        git config --global merge.rebase false
+        make git-config GIT_NAME="Your Name" GIT_EMAIL="your@email.com"
+        make.bat git-config "Your Name" "your@email.com"
         ```
     - Close the terminal
 
@@ -175,14 +179,13 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
     - select "clone from github". This will help you clone the repository without the need of ssh keys
     - Write the url of the repository: https://github.com/your_group/your_project
     - Select the folder where you want to clone the repository
-2) OPTION2: If downloaded  DownloadZip in github:
+2) OPTION2: If you downloaded the ZIP from GitHub:
     - Go to code in github and select download zip
     - Unzip the folder
-    - Move the unzipped folder to a short folder (e.g. C:\practicas_ia)
-    -
+    - Move the unzipped folder to a short path (e.g. C:\practicas_ia)
 3) Open the repository
     - Open the command palette (Ctrl+Shift+P)
-    - Write "Open in Folder"
+    - Write "File: Open Folder..."
     - Select the folder where you cloned the repository
 
 ## Create environment
@@ -192,7 +195,7 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
         ```bash
         uv sync
         ```
-    - Assure that the environment is activated:
+    - Make sure that the environment is activated:
         - Linux/macOS:
         ```bash
         source .venv/bin/activate
@@ -213,11 +216,11 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
   ``` -->
 
   
-  When VSCODE detect that you are creating a new environment, say yes
+  When VS Code detects that you are creating a new environment, say yes
 
 ## Run/Debug a Jupyter-Notebook in VSCODE
 0) Open the notebook you want to run and make sure it is on the active tab.
-1) Press Run-All option to run all the notebook 
+1) Press "Run All" to run the whole notebook 
 ![Selecting environment](./assets/select_env.png)
 2) Select the generated environment (.venv)
  
@@ -230,7 +233,7 @@ Remember that you can set breakpoints (red-dots). Code execution will stop there
 ## Run/Debug a module in VSCODE
 1) Open the repository in VS Code
 2) Open the "run and debug" section
-3) Select the configuration you want to run (e.g. "Python: Current Module" or "src.exercise_01.dataset")
+3) Select the configuration you want to run (e.g. "Python: Module" or "exercise_01.dataset")
 4) Press Start debugging
 
 <!-- ## Submitting the code

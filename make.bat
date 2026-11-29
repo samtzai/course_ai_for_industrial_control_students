@@ -60,7 +60,7 @@ python -m src.train
 goto :eof
 
 :format
-ruff src
+ruff format src
 goto :eof
 
 :lint

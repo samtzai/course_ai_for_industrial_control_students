@@ -4,9 +4,9 @@
 - **Nombres:** ________________________________
 - **Uso de IA: no / sí, para…** ________________________________
 
-Criterio de corrección:se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
+Criterio de corrección: se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
 
-Entrega el cuestionario en formato `.md`, no PDF.
+Entregad el cuestionario en formato `.md`, no PDF.
 
 ## Student Information
 - **Date**: ________________________________
@@ -40,9 +40,9 @@ Entrega el cuestionario en formato `.md`, no PDF.
 ### 1.2 Variance and Information
 
 **Question 4**: If PCA explains 85% of the variance with 2 components out of 10 original features, what does this mean?
-- a) We lost 85% of the information
-- b) We kept 85% of the original information using only 2 features instead of 10
-- c) The remaining 8 features are more important
+- a) We lost 85% of the variance
+- b) We kept 85% of the variance using only 2 principal components instead of the 10 original features
+- c) The remaining 8 components are more important
 - d) The PCA failed because we need 100% variance
 
 **Question 5**: Which of the following is NOT a common application of PCA?

@@ -4,9 +4,9 @@
 - **Nombres:** ________________________________
 - **Uso de IA: no / sí, para…** ________________________________
 
-Criterio de corrección:se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
+Criterio de corrección: se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
 
-Entrega el cuestionario en formato `.md`, no PDF.
+Entregad el cuestionario en formato `.md`, no PDF.
 
 ## Student Information
 - **Date**: ________________________________
@@ -104,7 +104,7 @@ Entrega el cuestionario en formato `.md`, no PDF.
 - c) Identifying defect patterns
 - d) All of the above
 
-**Question 13**: In the tutorial's 3D visualization, what was the purpose of using PCA?
+**Question 13**: In the tutorial's 2D PCA projection plot, what was the purpose of using PCA?
 - a) To reduce the dataset size
 - b) To speed up the clustering algorithm
 - c) To visualize high-dimensional data in 3D space

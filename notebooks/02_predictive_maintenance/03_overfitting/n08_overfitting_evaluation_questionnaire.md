@@ -4,9 +4,9 @@
 - **Nombres:** ________________________________
 - **Uso de IA: no / sí, para…** ________________________________
 
-Criterio de corrección:se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
+Criterio de corrección: se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
 
-Entrega el cuestionario en formato `.md`, no PDF.
+Entregad el cuestionario en formato `.md`, no PDF.
 
 ## Student Information
 - **Date**: ________________________________
@@ -60,7 +60,7 @@ _______________________________________________________________________________
 - c) Complex model (128-64-32 neurons)
 - d) All models overfit equally
 
-**Question 7**: With a very small dataset (e.g., 20 samples), which strategy is most effective?
+**Question 7**: With a very small dataset (e.g., 20 samples), which strategy would you choose? Justify your choice with your own results and relate it to the notebook's design recipe ("first get a model that can overfit, then reduce overfitting").
 - a) Use a complex model with heavy regularization
 - b) Use a simple model with light regularization
 - c) Increase the number of training epochs

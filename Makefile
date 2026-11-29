@@ -1,4 +1,4 @@
-.PHONY: init format lint git-config
+.PHONY: install train format lint git-config
 
 GIT_NAME ?=
 GIT_EMAIL ?=
@@ -31,7 +31,7 @@ train:
 	@python3 -m src.train
 
 format:
-	ruff src 
+	ruff format src
 
 lint:
 	ruff check src 

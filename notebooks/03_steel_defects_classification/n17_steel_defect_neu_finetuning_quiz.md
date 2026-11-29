@@ -6,7 +6,7 @@
 
 Criterio de corrección: se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
 
-Entrega el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifras, cópialas de **vuestra** ejecución (y, si habéis cambiado algún parámetro, indicad cuál).
+Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifras, copiadlas de **vuestra** ejecución (y, si habéis cambiado algún parámetro, indicad cuál).
 
 ## Student Information
 - **Date**: ________________________________

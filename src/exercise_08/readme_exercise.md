@@ -14,11 +14,11 @@ Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are 
 
 Develop a deep autoencoder model that can compress and decompress images from CIFAR-10 dataset
 
-1) Create a encoder decoder architecture. For the encoder part, use the convolutional architecture from exercise_05
+1) Create an encoder-decoder architecture. For the encoder part, use the convolutional architecture from exercise_05
 2) Set the autoencoder loss
-2) Use the encoder and decoder to train and evaluate a model to compress and decompress images
-3) Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics (which are the ones that are needed?)
-4) Use the encoder of the autoencoder to train and evaluate a model to classify in CIFAR-10 dataset
+3) Use the encoder and decoder to train and evaluate a model to compress and decompress images
+4) Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics (which are the ones that are needed?)
+5) Use the encoder of the autoencoder to train and evaluate a model to classify in CIFAR-10 dataset
 
 ## Task Formalization
 
@@ -103,10 +103,10 @@ Include and discuss examples of original and reconstructed images from your own 
 
 ### Discussion of the results
 
-How the model solves the problem?
+How does the model solve the problem?
 Is there overfitting, underfitting or any other issues? 
 How can we improve the model?
-How this model will generalize to new data?
+How will this model generalize to new data?
 
 ## Design Feedback loops
 
@@ -119,9 +119,9 @@ You can include a table stating the changed parameters and the obtained results 
 
 Please answer the following questions. Include graphs if necessary. Store the graphs in the `outs/exercise_08` folder.
 
-### Which are the differences you found between previous model and this one?
+### What differences did you find between the previous model and this one?
 
-### Does the model generalizes well to new data?
+### Does the model generalize well to new data?
 
 
 

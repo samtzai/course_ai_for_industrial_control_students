@@ -1,4 +1,4 @@
-# Exercise 3: Learn a Complex function with PyTorch
+# Exercise 3: Learn a complex function with PyTorch
 
 - **Group:** ________________________________
 - **Names:** ________________________________
@@ -104,7 +104,7 @@ Write your answer here
 
 ![image](../../outs/exercise_03/test_regression_plot.png)
 
-Metrics for each dataset is depicted: 
+Metrics for each dataset are shown: 
 
 ![image](../../outs/exercise_03/metrics.png)
 
@@ -129,10 +129,10 @@ Example for test set:
 
 ### Discussion of the results
 
-How the model solves the problem?
+How does the model solve the problem?
 Is there overfitting, underfitting or any other issues? 
 How can we improve the model?
-How this model will generalize to new data?
+How will this model generalize to new data?
 
 ## Design Feedback loops
 
@@ -145,9 +145,9 @@ You can include a table stating the changed parameters and the obtained results 
 
 Please answer the following questions. Include graphs if necessary. Store the graphs in the `outs/exercise_03` folder.
 
-### Which are the differences you found between previous model and this one?
+### What differences did you find between the previous model and this one?
 
-### Does the model generalizes well to new data?
+### Does the model generalize well to new data?
 
 
 

@@ -102,10 +102,10 @@ Include and discuss representative predictions or errors from your own results.
 
 ### Discussion of the results
 
-How the model solves the problem?
+How does the model solve the problem?
 Is there overfitting, underfitting or any other issues? 
 How can we improve the model?
-How this model will generalize to new data?
+How will this model generalize to new data?
 
 ## Design Feedback loops
 
@@ -120,7 +120,7 @@ Please answer the following questions. Include graphs if necessary. Store the gr
 
 ### Compare your CNN accuracy, recall and confusion matrix with the fully connected model from exercise 4. What effect did augmentation have in your experiment?
 
-### Does the model generalizes well to new data?
+### Does the model generalize well to new data?
 
 
 

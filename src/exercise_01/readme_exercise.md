@@ -77,7 +77,7 @@ Since we are dealing with a regression problem, we will use the mean squared err
 
 ### Dataset description
 
-Dataset contains 100 noisy data points with a noise standard deviation of 20 from the true function (y = 5x + 2).
+The example scripts generate 10,000 training, 2,000 validation and 2,000 test points (`NoisyRegressionDataset(size=...)`), with Gaussian noise of standard deviation 20 around the true function (y = 5x + 2).
 
 ### Data preparation and preprocessing
 
@@ -140,13 +140,13 @@ As a regression problem, we will use the mean squared error (MSE), mean absolute
 
 We can appreciate regression plots for train, validation and test sets.
 
-![image](../../outs/exercise_01//train_regression_plot.png)
+![image](../../outs/exercise_01/train_regression_plot.png)
 
-![image](../../outs/exercise_01//validation_regression_plot.png)
+![image](../../outs/exercise_01/validation_regression_plot.png)
 
 ![image](../../outs/exercise_01/test_regression_plot.png)
 
-Metrics for each dataset is depicted: 
+Metrics for each dataset are shown: 
 
 ![image](../../outs/exercise_01/metrics.png)
 
@@ -177,7 +177,7 @@ Example for test set:
 
 *Task for the student: Describe the process you have followed to improve the model and the evolution of performance of the model during the process.*
 
-*You can include a table stating the chanched parameters and the obtained results after the process.*
+*You can include a table stating the changed parameters and the obtained results after the process.*
 
 
 ## Additional Questions
