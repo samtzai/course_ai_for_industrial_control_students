@@ -1,89 +1,108 @@
-# Artificial Intelligence Applied to Industrial Control 
+# Artificial Intelligence Applied to Industrial Control
 
-This repository is part of a course designed to provide students with the fundamental concepts and techniques of Artificial Intelligence (AI) currently used to solve real-world problems in Industrial Control, taught at the University of the Basque Country (UPV/EHU). 
+This repository is part of a course designed to provide students with the fundamental concepts and techniques of Artificial Intelligence (AI) currently used to solve real-world problems in Industrial Control, taught at the University of the Basque Country (UPV/EHU).
 
 Developed by [Artzai Picon](https://github.com/samtzai)
 
-## What's Included
+## What's included
 
-This course repository contains comprehensive materials organized into two different sections:
+This repository contains two main sections:
 
-- **Notebooks**: They are meant to help the student to understand the concepts taught during the classes. They are based on python notebooks.
-- **src**: As python notebooks are not suitable for professional coding, in this section, we include modular python code to help the students learn appropriate python coding.
+- **Notebooks** (`notebooks/`): Jupyter notebooks that help you understand the concepts taught in class.
+- **Source code** (`src/`): modular Python code, closer to professional practice than notebooks.
 
-### 📚 **Notebooks** (`notebooks/`)
-- **Environment Setup** (`00_python_basics/`): Python basics and introduction
-- **Introduction to AI** (`01_introduction/`): 
-  - Linear model training 
-  - Complex function fitting exercises
-- **Predictive Maintenance** (`04_predictive_maintenance/`):
-  - Supervised classification techniques
-  - [AI4I 2020 machine failure classification](./notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb): class imbalance, ROC/PR curves and cost-based thresholds ([quiz](./notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification_quiz.md))
-  - Unsupervised anomaly detection
-  - Overfitting prevention strategies
-  - Feature selection methods
-  - Complete supervised classification application
-  - [NASA C-MAPSS remaining useful life prediction](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb): feature-based MLP, 1D-CNN and LSTM models ([quiz](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction_quiz.md))
-- **Steel Defects Classification** (`06_steel_defects_classification/`):
-  - P6 (I): binary and multiclass classification and data augmentation with the NEU surface defect dataset ([quiz](./notebooks/06_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md))
-  - P6 (I): [ResNet18 transfer learning and fine-tuning](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) ([quiz](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_quiz.md))
-- **Reinforcement Learning** (`06_reinforcement_learning/`):
-  - P6 (II): Q-learning tutorial with grid robot
-  - P6 (II): Lunar Lander deep Q-learning (DQN) with pre-trained weights
-  - P6 (II): [Cart-pole: RL (DQN) vs. classical control (PID, LQR)](./notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control.ipynb) ([quiz](./notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control_quiz.md))
-  - A quiz for every notebook
+### Notebooks (`notebooks/`)
 
-### 🛠️ **Source Code** (`src/`)
-- Modular exercises (`exercise_01/` through `exercise_09/`)
-- Reusable utility functions and classes (`utils/`)
-- Course project (`project_2627/`): see [project.md](./src/project_2627/project.md)
+Every notebook is listed the same way: the notebook file, its quiz when there is one, and a Colab badge.
+
+- **n00** has no quiz.
+- Both PCA notebooks (**n08**) share one quiz.
+- **n12**, **n13** and **n14** share one quiz (the file is named after n14). **n15** has its own quiz.
+
+#### Environment setup (`00_python_basics/`)
+
+| Id | Notebook | Quiz | Colab |
+|---|---|---|---|
+| n00 | [Python basics](./notebooks/00_python_basics/n00_python_basics_introduction.ipynb) | — | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/00_python_basics/n00_python_basics_introduction.ipynb) |
+
+#### Introduction to AI (`01_introduction/`)
+
+| Id | Notebook | Quiz | Colab |
+|---|---|---|---|
+| n01 | [Linear model training](./notebooks/01_introduction/n01_linear_model_training.ipynb) | [quiz](./notebooks/01_introduction/n01_linear_model_training_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/01_introduction/n01_linear_model_training.ipynb) |
+| n02 | [Complex function fitting](./notebooks/01_introduction/n02_complex_function_fitting.ipynb) | [quiz](./notebooks/01_introduction/n02_complex_function_fitting_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/01_introduction/n02_complex_function_fitting.ipynb) |
+
+#### Predictive maintenance (`04_predictive_maintenance/`)
+
+| Id | Notebook | Quiz | Colab |
+|---|---|---|---|
+| n03 | [Classification tutorial](./notebooks/04_predictive_maintenance/01_supervised_classification/n03_classification_tutorial.ipynb) | [quiz](./notebooks/04_predictive_maintenance/01_supervised_classification/n03_classification_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/01_supervised_classification/n03_classification_tutorial.ipynb) |
+| n03b | [AI4I 2020 machine failure classification](./notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb) | [quiz](./notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb) |
+| n04 | [K-means clustering](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n04_kmeans_clustering_tutorial.ipynb) | [quiz](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n04_kmeans_clustering_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n04_kmeans_clustering_tutorial.ipynb) |
+| n05 | [Simple 2D anomaly detection](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n05_simple_2d_anomaly_detection.ipynb) | [quiz](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n05_simple_2d_anomaly_det_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n05_simple_2d_anomaly_detection.ipynb) |
+| n06 | [Anomaly detection](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n06_anomaly_detection_tutorial.ipynb) | [quiz](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n06_anomaly_detection_tutorial_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n06_anomaly_detection_tutorial.ipynb) |
+| n07 | [Overfitting and underfitting](./notebooks/04_predictive_maintenance/03_overfitting/n07_overfitting_underfitting_demo_sin.ipynb) | [quiz](./notebooks/04_predictive_maintenance/03_overfitting/n07_overfitting_evaluation_questionnaire.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/03_overfitting/n07_overfitting_underfitting_demo_sin.ipynb) |
+| n08 | [PCA in 2D](./notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_2d_demonstration.ipynb) | [quiz](./notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_2d_demonstration.ipynb) |
+| n08 | [PCA demonstration](./notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_demonstration.ipynb) | [quiz](./notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_demonstration.ipynb) |
+| n09 | [Synthetic wine quality classification](./notebooks/04_predictive_maintenance/05_supervised_classification_app/n09_wine_quality_clf.ipynb) | [quiz](./notebooks/04_predictive_maintenance/05_supervised_classification_app/n09_wine_quality_clf_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n09_wine_quality_clf.ipynb) |
+| n10 | [Synthetic wine quality regression](./notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg.ipynb) | [quiz](./notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg.ipynb) |
+| n11 | [NASA C-MAPSS remaining useful life prediction](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb) | [quiz](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb) |
+
+#### Steel defects classification (`06_steel_defects_classification/`), P6 (I)
+
+| Id | Notebook | Quiz | Colab |
+|---|---|---|---|
+| n12 | [NEU binary classification](./notebooks/06_steel_defects_classification/n12_steel_defect_neu_binary.ipynb) | [quiz](./notebooks/06_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n12_steel_defect_neu_binary.ipynb) |
+| n13 | [NEU multiclass classification](./notebooks/06_steel_defects_classification/n13_steel_defect_neu_multiclass.ipynb) | [quiz](./notebooks/06_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n13_steel_defect_neu_multiclass.ipynb) |
+| n14 | [NEU data augmentation](./notebooks/06_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) | [quiz](./notebooks/06_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) |
+| n15 | [NEU ResNet18 transfer learning and fine-tuning](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) | [quiz](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) |
+
+#### Reinforcement learning (`06_reinforcement_learning/`), P6 (II)
+
+| Id | Notebook | Quiz | Colab |
+|---|---|---|---|
+| n16 | [Grid robot Q-learning](./notebooks/06_reinforcement_learning/n16_grid_robot_qlearning_tutorial_training_process.ipynb) | [quiz](./notebooks/06_reinforcement_learning/n16_grid_robot_qlearning_tutorial_training_process_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n16_grid_robot_qlearning_tutorial_training_process.ipynb) |
+| n17 | [Lunar Lander deep Q-learning (DQN)](./notebooks/06_reinforcement_learning/n17_lunar_lander_reinforcement_learning.ipynb) | [quiz](./notebooks/06_reinforcement_learning/n17_lunar_lander_reinforcement_learning_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n17_lunar_lander_reinforcement_learning.ipynb) |
+| n18 | [Cart-pole: RL (DQN) vs. classical control (PID, LQR)](./notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control.ipynb) | [quiz](./notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control.ipynb) |
+
+### Source code (`src/`)
+
+- [Exercise 1](./src/exercise_01/readme_exercise.md): Learn a linear function with PyTorch
+- [Exercise 2](./src/exercise_02/readme_exercise.md): Learn a non-linear function with PyTorch
+- [Exercise 3](./src/exercise_03/readme_exercise.md): Learn a complex function with PyTorch
+- [Exercise 4](./src/exercise_04/readme_exercise.md): Defibrillation detection from ECG (fully connected and CNN)
+- [Exercise 5](./src/exercise_05/readme_exercise.md): Defibrillation detection from ECG (LSTM/GRU, optionally combined with CNNs)
+- [Exercise 6](./src/exercise_06/readme_exercise.md): Image classification on CIFAR-10 (fully connected; baseline for exercise 7)
+- [Exercise 7](./src/exercise_07/readme_exercise.md): Image classification on CIFAR-10 (CNN, with and without data augmentation)
+- [Exercise 8](./src/exercise_08/readme_exercise.md): Convolutional autoencoder on CIFAR-10
+- [Exercise 9](./src/exercise_09/readme_exercise.md): Variational autoencoder on CIFAR-10
+- Utilities (`utils/`): [`prepare_ecg_data.py`](./src/utils/prepare_ecg_data.py) joins and extracts the ECG dataset.
+- Course project (`project_2627/`): see [project.md](./src/project_2627/project.md).
 - Exercise outputs go in `outs/exercise_XX/` (not `out/`). Submit each exercise as a zip containing `src/` and `outs/`, with the report in Markdown (`.md`, not PDF).
 
-### 💾 **Data** (`data/`)
-- ECG datasets for biomedical signal processing
+### Data (`data/`)
+
+- ECG datasets for biomedical signal processing.
 - Exercises 4 and 5 automatically join the two ECG zip fragments and extract `data/ecg/cut_pub_4sec.mat` on first use. Alternatively, run `python -m src.utils.prepare_ecg_data` from the repository root. In Colab, clone the repository first, change to its root with `%cd`, and run `!python -m src.utils.prepare_ecg_data`. Existing extracted data is reused; allow disk space for the archive and extracted file.
 
-### 📋 **Configuration Files**
-- `pyproject.toml`: Python project configuration
-- `Makefile`: Build and automation scripts
-- `make.bat`: Windows equivalent of the Makefile
+### Configuration files
+
+- `pyproject.toml`: Python project configuration.
+- `Makefile`: build and automation scripts (Linux/macOS).
+- `make.bat`: Windows equivalent of the Makefile.
 
 ## Run in Google Colab
 
-| Notebook | Colab |
-|---|---|
-| Python basics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/00_python_basics/n00_python_basics_introduction.ipynb) |
-| Linear model training | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/01_introduction/n01_linear_model_training.ipynb) |
-| Complex function fitting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/01_introduction/n02_complex_function_fitting.ipynb) |
-| Classification tutorial | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/01_supervised_classification/n03_classification_tutorial.ipynb) |
-| AI4I machine failure classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/01_supervised_classification/n03b_ai4i_failure_classification.ipynb) |
-| K-means clustering | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n04_kmeans_clustering_tutorial.ipynb) |
-| Simple 2D anomaly detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n05_simple_2d_anomaly_detection.ipynb) |
-| Anomaly detection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/02_unsupervised_anomaly/n06_anomaly_detection_tutorial.ipynb) |
-| Overfitting and underfitting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/03_overfitting/n07_overfitting_underfitting_demo_sin.ipynb) |
-| PCA in 2D | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_2d_demonstration.ipynb) |
-| PCA demonstration | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/04_feature_selection/n08_pca_demonstration.ipynb) |
-| Synthetic wine quality classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n09_wine_quality_clf.ipynb) |
-| Synthetic wine quality regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg.ipynb) |
-| C-MAPSS remaining useful life prediction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb) |
-| NEU binary classification (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n12_steel_defect_neu_binary.ipynb) |
-| NEU multiclass classification (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n13_steel_defect_neu_multiclass.ipynb) |
-| NEU data augmentation (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) |
-| NEU ResNet18 fine-tuning (P6 I) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) |
-| Grid robot Q-learning (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n16_grid_robot_qlearning_tutorial_training_process.ipynb) |
-| Lunar Lander reinforcement learning (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n17_lunar_lander_reinforcement_learning.ipynb) |
-| Cart-pole: RL vs. PID/LQR (P6 II) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_reinforcement_learning/n18_cartpole_rl_vs_control.ipynb) |
+Use the Colab badge in the notebook tables above. Complete and submit the quizzes (`.md`) as you would when working locally.
 
-Complete and submit the quizzes (`.md`) as you would when working locally.
-
-## Installation:
-Follow this section if you are installing the development tools in your own computer. 
-This process has been already done at the University lab. 
+## Installation
+Follow this section if you are installing the development tools in your own computer.
+This process has been already done at the University lab.
 In that case, go to the "Open the repository in VS Code" section.
 
 On Linux, you can use the [Makefile](./Makefile) to create the environment.
 
-### INSTALL APPLICATIONS
+### Install applications
 <!-- 1) Install python3 from the Microsoft Store (python 3.13) -->
 #### macOS
 1) Install [Visual Studio Code for macOS](https://code.visualstudio.com/download).
@@ -119,7 +138,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
    $env:Path += ";$env:USERPROFILE\.local\bin"
    ```
 
-### CONFIGURE WINDOWS POLICIES
+### Configure Windows policies
 
 On Windows, if long paths are not enabled, enable them in PowerShell with admin rights:
 
@@ -130,14 +149,14 @@ New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name
 ```
 3) Execute the following command in administrative rights powershell to allow script execution (**Run as administrator**)
 
-Note: In windows, if script running rights are not allowed, change script policy in Powershell with admin rights for your user. 
+Note: In windows, if script running rights are not allowed, change script policy in Powershell with admin rights for your user.
 
 ```bash
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 ```
-## Configure your development stack:
+## Configure your development stack
 1) Open VSCode
-2) Install the following extensions on the extensions tab in VS Code    
+2) Install the following extensions on the extensions tab in VS Code
     - Recommended extensions in VS Code:
         - Jupyter
         <!-- - WSL -->
@@ -177,13 +196,13 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
     - Open the command palette (Ctrl+Shift+P)
     - Write "Git: Clone"
     - select "clone from github". This will help you clone the repository without the need of ssh keys
-    - Write the url of the repository: https://github.com/your_group/your_project
+    - Write the url of the repository: https://github.com/samtzai/course_ai_for_industrial_control_students
     - Select the folder where you want to clone the repository
-2) OPTION2: If you downloaded the ZIP from GitHub:
+3) OPTION2: If you downloaded the ZIP from GitHub:
     - Go to code in github and select download zip
     - Unzip the folder
     - Move the unzipped folder to a short path (e.g. C:\practicas_ia)
-3) Open the repository
+4) Open the repository
     - Open the command palette (Ctrl+Shift+P)
     - Write "File: Open Folder..."
     - Select the folder where you cloned the repository
@@ -204,33 +223,33 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
         ```bash
         .\.venv\Scripts\Activate.ps1
         ```
-  
+
   <!-- In windows, If you have permissions issues to run the command execute bypassing the execution permits:
-      
+
   ```bash
     Powershell -ExecutionPolicy Bypass -File ".\scripts\create_env.ps1"
   ```
-  Or allow script running the following command in a administrative rights powershell: 
+  Or allow script running the following command in a administrative rights powershell:
   ```bash
     Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
   ``` -->
 
-  
+
   When VS Code detects that you are creating a new environment, say yes
 
-## Run/Debug a Jupyter-Notebook in VSCODE
+## Run/Debug a Jupyter notebook in VS Code
 0) Open the notebook you want to run and make sure it is on the active tab.
-1) Press "Run All" to run the whole notebook 
+1) Press "Run All" to run the whole notebook
 ![Selecting environment](./assets/select_env.png)
 2) Select the generated environment (.venv)
- 
+
 If we want to debug step by step instead, we will go to the cell:
 1) press "Run-By-Line":
 2) press "run next line"
 ![Debugging Cell](./assets/cell_debug.png)
 Remember that you can set breakpoints (red-dots). Code execution will stop there.
 
-## Run/Debug a module in VSCODE
+## Run/Debug a module in VS Code
 1) Open the repository in VS Code
 2) Open the "run and debug" section
 3) Select the configuration you want to run (e.g. "Python: Module" or "exercise_01.dataset")
@@ -244,4 +263,4 @@ git add .
 git commit -m "commit message"
 git push
 ``` -->
- 
+
