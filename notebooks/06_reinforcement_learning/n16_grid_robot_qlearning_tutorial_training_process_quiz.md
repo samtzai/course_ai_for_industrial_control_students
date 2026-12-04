@@ -1,179 +1,179 @@
-# Q-learning: robot en una rejilla 2D (n16) - Cuestionario de evaluación
+# Q-learning: Robot on a 2D Grid (n16) - Evaluation Quiz
 
-- **Grupo:** ________________________________
-- **Nombres:** ________________________________
-- **Uso de IA: no / sí, para…** ________________________________
+- **Group:** ________________________________
+- **Names:** ________________________________
+- **AI use: no / yes, for…** ________________________________
 
-Criterio de corrección: se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
+Grading criterion: what matters most is that you understand the concepts and explain them in your own words and with your own results.
 
-Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifras, copiadlas de **vuestra** ejecución (y, si habéis cambiado algún parámetro, indicad cuál).
+Submit the quiz as a `.md` file, not PDF. When a question asks for numbers, copy them from **your** run (and, if you changed any parameter, say which one).
 
-## Información
-- **Fecha**: ________________________________
-- **Asignatura**: Aplicaciones de la IA para Control Industrial
-- **Notebook**: n16 - Q-learning: un robot que aprende a moverse por una rejilla 2D
+## Information
+- **Date**: ________________________________
+- **Course**: Applications of AI for Industrial Control
+- **Notebook**: n16 - Q-learning: a robot that learns to move around a 2D grid
 
 ---
 
-## Sección 1: Conceptos básicos
+## Section 1: Basic Concepts
 
-### 1.1 El entorno
+### 1.1 The Environment
 
-**Pregunta 1**: ¿Cuál es el objetivo principal del robot en la rejilla? Elegid una opción y justificadla.
-- a) Llegar a la meta evitando las trampas
-- b) Visitar todas las celdas de la rejilla una sola vez
-- c) Llegar a la meta en el mínimo número de pasos
-- d) Quedarse en la salida y no moverse
+**Question 1**: What is the robot's main goal in the grid? Choose one option and justify it.
+- a) Reach the goal while avoiding the traps
+- b) Visit every cell of the grid exactly once
+- c) Reach the goal in the minimum number of steps
+- d) Stay at the start and not move
 
-**Pregunta 2**: Completad la configuración de la rejilla 5×5:
-- Posición de salida: ________________________________
-- Posición de la meta: ________________________________
-- Recompensa de la meta: ________________________________
-- Posiciones de las trampas: ________________________________
-- Coste por paso: ________________________________
+**Question 2**: Complete the configuration of the 5×5 grid:
+- Start position: ________________________________
+- Goal position: ________________________________
+- Goal reward: ________________________________
+- Trap positions: ________________________________
+- Step cost: ________________________________
 
-**Pregunta 3**: ¿Qué representa el valor Q(s,a) en Q-learning? Elegid una opción y justificadla.
-- a) La recompensa inmediata por tomar la acción a en el estado s
-- b) La recompensa acumulada esperada por tomar la acción a en el estado s y seguir después la política óptima
-- c) La probabilidad de tomar la acción a en el estado s
-- d) El número de veces que se ha tomado la acción a en el estado s
+**Question 3**: What does the value Q(s,a) represent in Q-learning? Choose one option and justify it.
+- a) The immediate reward for taking action a in state s
+- b) The expected cumulative reward for taking action a in state s and following the optimal policy afterwards
+- c) The probability of taking action a in state s
+- d) The number of times action a has been taken in state s
 
-**Pregunta 4**: ¿Cuáles son las cuatro acciones posibles del robot?
+**Question 4**: What are the robot's four possible actions?
 1. ________________________________
 2. ________________________________
 3. ________________________________
 4. ________________________________
 
-### 1.2 Mecánica básica del Q-learning
+### 1.2 Basic Q-learning Mechanics
 
-**Pregunta 5**: ¿Qué pasa cuando el robot intenta salirse de la rejilla? Buscad en las **actualizaciones de Q** que imprime vuestro notebook un ejemplo de esta situación y copiadlo (estado, acción, recompensa, Q antes y después).
+**Question 5**: What happens when the robot tries to move off the grid? Look through the **Q updates** printed by your notebook for an example of this situation and copy it (state, action, reward, Q before and after).
 
-_Vuestra respuesta:_
+_Your answer:_
 _______________________________________________________________________________
 _______________________________________________________________________________
 
 ---
 
-## Sección 2: El algoritmo de Q-learning
+## Section 2: The Q-learning Algorithm
 
-### 2.1 Fundamentos matemáticos
+### 2.1 Mathematical Foundations
 
-**Pregunta 6**: Completad la regla de actualización del Q-learning:
+**Question 6**: Complete the Q-learning update rule:
 
 Q(s, a) ← Q(s, a) + α [________________________________]
 
-Donde:
+Where:
 - s: ________________________________
 - a: ________________________________
 - α: ________________________________
 - γ: ________________________________
 - r: ________________________________
 
-**Pregunta 7**: Explicad con vuestras palabras el papel de cada hiperparámetro:
+**Question 7**: Explain in your own words the role of each hyperparameter:
 
-**Tasa de aprendizaje (α = 0.1):**
+**Learning rate (α = 0.1):**
 _______________________________________________________________________________
 
-**Factor de descuento (γ = 0.9):**
+**Discount factor (γ = 0.9):**
 _______________________________________________________________________________
 
-**ε inicial (ε = 1.0):**
+**Initial ε (ε = 1.0):**
 _______________________________________________________________________________
 
-### 2.2 El proceso de entrenamiento
+### 2.2 The Training Process
 
-**Pregunta 8**: Describid en orden los cuatro pasos principales del bucle de entrenamiento:
+**Question 8**: Describe in order the four main steps of the training loop:
 1. ________________________________
 2. ________________________________
 3. ________________________________
 4. ________________________________
 
-**Pregunta 9**: ¿Qué es la política ε-greedy y por qué es importante?
+**Question 9**: What is the ε-greedy policy and why is it important?
 
-_Definición:_
+_Definition:_
 _______________________________________________________________________________
 
-_Importancia:_
-_______________________________________________________________________________
-
----
-
-## Sección 3: Exploración frente a explotación
-
-### 3.1 La estrategia
-
-**Pregunta 10**: Si ε = 0.2, ¿qué porcentaje del tiempo el agente…
-- explora (acción aleatoria): ________________________________ %
-- explota (mejor acción conocida): ________________________________ %
-
-**Pregunta 11**: ¿Por qué ε suele ir bajando durante el entrenamiento?
-
-_Vuestra respuesta:_
-_______________________________________________________________________________
-_______________________________________________________________________________
-
-**Pregunta 12**: ¿Qué pasaría si ponemos…? Comprobadlo en el **laboratorio** y contad lo que habéis visto.
-- **Tasa de aprendizaje α = 0** (o casi, 0.01): ________________________________
-- **Factor de descuento γ = 0**: ________________________________
-
-### 3.2 Análisis del rendimiento
-
-**Pregunta 13**: En la **animación del entrenamiento**, describid qué hace el robot en el episodio 1, en el 60 y en el 1000. ¿Desde dónde empiezan a «propagarse» los valores Q positivos en el mapa de la derecha y por qué?
-
-_Vuestra respuesta:_
-_______________________________________________________________________________
+_Importance:_
 _______________________________________________________________________________
 
 ---
 
-## Sección 4: Proceso de entrenamiento y resultados
+## Section 3: Exploration vs. Exploitation
 
-### 4.1 Seguimiento del rendimiento
+### 3.1 The Strategy
 
-**Pregunta 14**: ¿Qué información se registra durante el entrenamiento para seguir el rendimiento del agente? Citad al menos 4 métricas y copiad el valor final de **vuestra** ejecución:
+**Question 10**: If ε = 0.2, what percentage of the time does the agent…
+- explore (random action): ________________________________ %
+- exploit (best known action): ________________________________ %
 
-| Métrica | Valor final (vuestro) |
+**Question 11**: Why does ε usually decrease during training?
+
+_Your answer:_
+_______________________________________________________________________________
+_______________________________________________________________________________
+
+**Question 12**: What would happen if we set…? Check it in the **lab** and describe what you saw.
+- **Learning rate α = 0** (or nearly, 0.01): ________________________________
+- **Discount factor γ = 0**: ________________________________
+
+### 3.2 Performance Analysis
+
+**Question 13**: In the **training animation**, describe what the robot does in episode 1, in episode 60 and in episode 1000. Where do the positive Q-values start to "propagate" from on the map on the right, and why?
+
+_Your answer:_
+_______________________________________________________________________________
+_______________________________________________________________________________
+
+---
+
+## Section 4: Training Process and Results
+
+### 4.1 Performance Tracking
+
+**Question 14**: What information is recorded during training to track the agent's performance? Name at least 4 metrics and copy the final value from **your** run:
+
+| Metric | Final value (yours) |
 |---|---|
 | | |
 | | |
 | | |
 | | |
 
-**Pregunta 15**: ¿Qué significa que los valores Q «convergen» durante el entrenamiento? Usad la tabla de evolución de Q del estado (2, 2) de vuestro notebook como ejemplo.
+**Question 15**: What does it mean for the Q-values to "converge" during training? Use the Q-evolution table for state (2, 2) from your notebook as an example.
 
-_Vuestra respuesta:_
+_Your answer:_
 _______________________________________________________________________________
 _______________________________________________________________________________
 
-### 4.2 Análisis crítico
+### 4.2 Critical Analysis
 
-**Pregunta 16**: Durante un entrenamiento observáis que:
-- La recompensa por episodio sube durante 200 episodios y luego se estanca
-- La tasa de éxito llega al 85 % hacia el episodio 150
-- Los valores Q de los pares estado-acción óptimos se estabilizan hacia el episodio 180
-- ε ha bajado de 1.0 a 0.1
+**Question 16**: During a training run you observe that:
+- The reward per episode rises for 200 episodes and then plateaus
+- The success rate reaches 85% around episode 150
+- The Q-values of the optimal state-action pairs stabilize around episode 180
+- ε has decreased from 1.0 to 0.1
 
-Analizad la situación y explicad qué indica sobre el proceso de aprendizaje:
+Analyze the situation and explain what it indicates about the learning process:
 
-_Vuestro análisis:_
+_Your analysis:_
 _______________________________________________________________________________
 _______________________________________________________________________________
 _______________________________________________________________________________
 
 ---
 
-## Sección 5: Vuestros experimentos (laboratorio)
+## Section 5: Your Experiments (Lab)
 
-**Pregunta 17**: Copiad la tabla del **barrido α × γ** de vuestro notebook (episodio en que se alcanza un 90 % de éxito). ¿Qué combinación aprende antes? ¿Hay alguna que no llegue nunca? Explicad por qué.
+**Question 17**: Copy the table of the **α × γ sweep** from your notebook (episode at which 90% success is reached). Which combination learns first? Is there any that never gets there? Explain why.
 
-_Vuestra respuesta:_
+_Your answer:_
 _______________________________________________________________________________
 _______________________________________________________________________________
 
-**Pregunta 18**: En el laboratorio, poned la **recompensa por paso** a 0 y después a +1 (con el resto por defecto). ¿Qué hace la política final en cada caso? ¿Qué os enseña esto sobre el diseño de la recompensa en un problema industrial?
+**Question 18**: In the lab, set the **reward per step** to 0 and then to +1 (leaving everything else at the defaults). What does the final policy do in each case? What does this teach you about reward design in an industrial problem?
 
-_Con 0:_ ________________________________
+_With 0:_ ________________________________
 
-_Con +1:_ ________________________________
+_With +1:_ ________________________________
 
-_Conclusión:_ _______________________________________________________________________________
+_Conclusion:_ _______________________________________________________________________________

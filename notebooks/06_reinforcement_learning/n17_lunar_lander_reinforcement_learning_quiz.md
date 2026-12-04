@@ -1,12 +1,12 @@
 # Lunar Lander Reinforcement Learning Tutorial - Evaluation Questionnaire
 
-- **Grupo:** ________________________________
-- **Nombres:** ________________________________
-- **Uso de IA: no / sí, para…** ________________________________
+- **Group:** ________________________________
+- **Names:** ________________________________
+- **AI use: no / yes, for…** ________________________________
 
-Criterio de corrección: se valora sobre todo que entendáis los conceptos y los expliquéis con vuestras palabras y vuestros resultados.
+Grading criterion: what matters most is that you understand the concepts and explain them in your own words and with your own results.
 
-Entregad el cuestionario en formato `.md`, no PDF.
+Submit the quiz as a `.md` file, not PDF.
 
 ## Student Information
 - **Date**: ________________________________
