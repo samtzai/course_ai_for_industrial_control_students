@@ -33,7 +33,7 @@ MANIFEST
 
 data/cifar*
 data/neu/
-data/project_2627/hieroglyphs-dataset/
+data/exercise_11/hieroglyphs-dataset/
 
 
 # PyInstaller
@@ -171,12 +171,12 @@ cython_debug/
 # outs/
 # *.mat
 data/ecg/cut_pub_4sec.mat
-outs/project_2627/confusion_matrix.png
-outs/project_2627/dataset_examples.png
-outs/project_2627/loss_plot.png
-outs/project_2627/per_class_metrics.png
-outs/project_2627/test_classification_report.csv
-outs/project_2627/test_metrics.json
+outs/exercise_11/confusion_matrix.png
+outs/exercise_11/dataset_examples.png
+outs/exercise_11/loss_plot.png
+outs/exercise_11/per_class_metrics.png
+outs/exercise_11/test_classification_report.csv
+outs/exercise_11/test_metrics.json
 
 # RL notebooks generated figures
 figures_cartpole/

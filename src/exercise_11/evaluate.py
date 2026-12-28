@@ -131,7 +131,7 @@ def main():
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     args = parser.parse_args()
 
-    output_folder = Path(__file__).resolve().parents[2] / "outs" / "project_2627"
+    output_folder = Path(__file__).resolve().parents[2] / "outs" / "exercise_11"
     evaluate_model(
         output_folder,
         get_device(args.device),

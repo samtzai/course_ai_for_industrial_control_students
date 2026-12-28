@@ -9,7 +9,7 @@ install:
 	@echo ------------------ PROJECT READY ---------------------- 
 	@echo "Activate env: source .venv/bin/activate"
 	@echo "Train model: make train"
-	@echo "  (trains the course project, src.project_2627)"
+	@echo "  (trains the exercise 11 baseline, src.exercise_11)"
 	@echo
 
 git-config:
@@ -29,7 +29,7 @@ git-config:
 	@echo
 
 train:
-	@uv run python -m src.project_2627.train
+	@uv run python -m src.exercise_11.train
 
 format:
 	ruff format src

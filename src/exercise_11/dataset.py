@@ -2,13 +2,13 @@
 
 Run this module once to download the data and create an example image plot::
 
-    uv run python -m src.project_2627.dataset
+    uv run python -m src.exercise_11.dataset
 
 Create each split with the same seed and class threshold. This ensures that
 the three datasets use the same class-to-index mapping and partition::
 
     from torch.utils.data import DataLoader
-    from src.project_2627.dataset import HieroglyphsDataset
+    from src.exercise_11.dataset import HieroglyphsDataset
 
     train_dataset = HieroglyphsDataset(split="train", seed=42)
     val_dataset = HieroglyphsDataset(split="val", seed=42)
@@ -41,7 +41,7 @@ from PIL import Image
 from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms
 
-DATASET_ROOT = Path(__file__).resolve().parents[2] / "data" / "project_2627" / "hieroglyphs-dataset"
+DATASET_ROOT = Path(__file__).resolve().parents[2] / "data" / "exercise_11" / "hieroglyphs-dataset"
 KAGGLE_DATASET = "ayatollahelkolally/hieroglyphs-dataset"
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".bmp"}
 SPLIT_RATIOS = {"train": 0.70, "val": 0.15, "test": 0.15}
@@ -90,7 +90,7 @@ class HieroglyphsDataset(Dataset):
         if not self.root_dir.is_dir():
             raise FileNotFoundError(
                 f"Dataset not found at {self.root_dir}. "
-                "Run `python -m src.project_2627.dataset` first."
+                "Run `python -m src.exercise_11.dataset` first."
             )
 
         class_files = {}
@@ -218,5 +218,5 @@ if __name__ == "__main__":
     print(f"First training label: {train_dataset.class_names[labels[0].item()]}")
     print(f"Validation batches: {len(val_loader)}, test batches: {len(test_loader)}")
 
-    output_folder = Path(__file__).resolve().parents[2] / "outs" / "project_2627"
+    output_folder = Path(__file__).resolve().parents[2] / "outs" / "exercise_11"
     train_dataset.plot(filepath=output_folder / "dataset_examples.png")

@@ -15,7 +15,7 @@ Developed by [Artzai Picon](https://github.com/samtzai)
 | P4b | [`src/exercise_05`](./src/exercise_05/readme_exercise.md) | Steel defects (NEU): fine-tuning a pre-trained ResNet18 on the same split |
 | P5 | [`src/exercise_06`](./src/exercise_06/readme_exercise.md) | ECG shockable vs non-shockable: fully connected and 1D CNN (part a), LSTM/GRU and CNN + RNN (part b) |
 | P6 | [`notebooks/04_predictive_maintenance/02_unsupervised_anomaly`](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/) | Anomaly detection: notebooks n05 and n06 and their quizzes |
-| Challenge | [`src/project_2627`](./src/project_2627/project.md) | Course project |
+| Additional practical | [`src/exercise_11`](./src/exercise_11/readme_exercise.md) | Hieroglyph image classification. It was the course project (`src/project_2627`) in 2026/27 of the sister course "Aplicaciones de IA para Control Industrial" |
 
 Exercises 7 and 8 (autoencoders) and exercises 9 and 10 (CIFAR-10) are optional.
 
@@ -93,7 +93,7 @@ Every notebook is listed the same way: the notebook file, its quiz when there is
 - [Exercise 9](./src/exercise_09/readme_exercise.md): Image classification on CIFAR-10 (fully connected; baseline for exercise 10) (optional extra)
 - [Exercise 10](./src/exercise_10/readme_exercise.md): Image classification on CIFAR-10 (CNN, with and without data augmentation) (optional extra)
 - Utilities (`utils/`): [`prepare_ecg_data.py`](./src/utils/prepare_ecg_data.py) joins and extracts the ECG dataset.
-- Course project (`project_2627/`): see [project.md](./src/project_2627/project.md).
+- [Exercise 11](./src/exercise_11/readme_exercise.md): Hieroglyph image classification (formerly the course project `src/project_2627` of "Aplicaciones de IA para Control Industrial", 2026/27).
 - Exercise outputs go in `outs/exercise_XX/` (not `out/`). Submit each exercise as a zip containing `src/` and `outs/`, with the report in Markdown (`.md`, not PDF).
 
 ### Data (`data/`)

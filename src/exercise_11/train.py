@@ -127,7 +127,7 @@ def main():
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     args = parser.parse_args()
 
-    output_folder = Path(__file__).resolve().parents[2] / "outs" / "project_2627"
+    output_folder = Path(__file__).resolve().parents[2] / "outs" / "exercise_11"
     device = get_device(args.device)
     print(f"Using device: {device}")
     train_model(

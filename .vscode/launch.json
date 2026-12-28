@@ -47,31 +47,31 @@
             "console": "integratedTerminal"
         },
         {
-            "name": "project_2627.dataset",
+            "name": "exercise_11.dataset",
             "type": "debugpy",
             "request": "launch",
-            "module": "src.project_2627.dataset",
+            "module": "src.exercise_11.dataset",
             "console": "integratedTerminal"
         },
         {
-            "name": "project_2627.model",
+            "name": "exercise_11.model",
             "type": "debugpy",
             "request": "launch",
-            "module": "src.project_2627.model",
+            "module": "src.exercise_11.model",
             "console": "integratedTerminal"
         },
         {
-            "name": "project_2627.train",
+            "name": "exercise_11.train",
             "type": "debugpy",
             "request": "launch",
-            "module": "src.project_2627.train",
+            "module": "src.exercise_11.train",
             "console": "integratedTerminal"
         },
         {
-            "name": "project_2627.evaluate",
+            "name": "exercise_11.evaluate",
             "type": "debugpy",
             "request": "launch",
-            "module": "src.project_2627.evaluate",
+            "module": "src.exercise_11.evaluate",
             "console": "integratedTerminal"
         },
          ]

@@ -1,6 +1,16 @@
-# Hieroglyph Classification Project
+# Exercise 11: Hieroglyph image classification
 
-## Goal
+- **Group:** ________________________________
+- **Names:** ________________________________
+- **AI use: no / yes, for...** ________________________________
+
+Grading criterion: the main focus is on understanding the concepts and explaining them in your own words using your own results.
+
+Submit this report in `.md` format, not PDF, in a zip containing `src/` and `outs/`. Save the outputs for this exercise in `outs/exercise_11/`.
+
+> Note: this exercise was the course project (`src/project_2627`) in 2026/27 of the sister course "Aplicaciones de IA para Control Industrial".
+
+## Objective
 
 Build and evaluate an image classifier that recognizes the hieroglyph classes in the provided dataset. Your goal is to develop a well-justified solution and analyze its behavior, not simply to maximize one score.
 
@@ -9,10 +19,10 @@ Build and evaluate an image classifier that recognizes the hieroglyph classes in
 The dataset is downloaded from Kaggle by running:
 
 ```powershell
-uv run python -m src.project_2627.dataset
+uv run python -m src.exercise_11.dataset
 ```
 
-The script stores the images under `data/project_2627/hieroglyphs-dataset/`. The downloaded images are excluded from version control. KaggleHub may require you to accept the dataset's terms or configure Kaggle access before downloading.
+The script stores the images under `data/exercise_11/hieroglyphs-dataset/`. The downloaded images are excluded from version control. KaggleHub may require you to accept the dataset's terms or configure Kaggle access before downloading.
 
 Images are grouped into folders named after their class. The shared loader retains classes with at least 15 images; smaller classes are excluded so each retained class can contribute examples to all three partitions. The retained data is split deterministically and stratified by class into 70% training, 15% validation, and 15% test data (with integer rounding per class). The default seed is 42. The class-to-index mapping is sorted and shared across the splits. Images are converted to grayscale and resized to 64 by 64 pixels by default.
 
@@ -21,7 +31,7 @@ Evaluation uses this same retained class list for the classification report, per
 Inspect the labels and sample images with:
 
 ```python
-from src.project_2627.dataset import HieroglyphsDataset
+from src.exercise_11.dataset import HieroglyphsDataset
 
 dataset = HieroglyphsDataset(split="train")
 print(dataset.list_classes())
@@ -42,11 +52,11 @@ The starter is intentionally simple: `model.py` contains a single linear layer o
 Run a baseline training and evaluation with:
 
 ```powershell
-uv run python -m src.project_2627.train
-uv run python -m src.project_2627.evaluate
+uv run python -m src.exercise_11.train
+uv run python -m src.exercise_11.evaluate
 ```
 
-Outputs, including the best checkpoint, loss curve, test metrics, per-class metrics plot and report, and confusion matrix, are written to `outs/project_2627/`.
+Outputs, including the best checkpoint, loss curve, test metrics, per-class metrics plot and report, and confusion matrix, are written to `outs/exercise_11/`.
 
 ## Requirements
 
@@ -62,8 +72,8 @@ Outputs, including the best checkpoint, loss curve, test metrics, per-class metr
 ## Deliverables
 
 - Working `dataset.py`, `model.py`, `train.py`, and `evaluate.py` modules.
-- A trained checkpoint and saved evaluation outputs in `outs/project_2627/`.
-- A PowerPoint presentation describing:
+- A trained checkpoint and saved evaluation outputs in `outs/exercise_11/`.
+- This report (`readme_exercise.md`), completed with your own results, describing:
   - The task, data, class filtering, and motivation.
   - The baseline model, its initial results, and what you observed was wrong or limited.
   - The metric or metrics you selected, why they are appropriate, and how you used them to compare experiments.
@@ -73,4 +83,4 @@ Outputs, including the best checkpoint, loss curve, test metrics, per-class metr
   - Final held-out test results, per-class behavior, and representative errors.
   - Limitations, computational or data constraints, and proposed next steps.
 
-Show the development path in chronological order: baseline, diagnosis, experiments, and final choice. Include plots or a compact experiment comparison table and enough configuration detail for another student to understand and reproduce your conclusions. Clearly distinguish validation results used during development from the final test results.
+Show the development path in chronological order: baseline, diagnosis, experiments, and final choice. Include plots (stored in `outs/exercise_11/`) or a compact experiment comparison table and enough configuration detail for another student to understand and reproduce your conclusions. Clearly distinguish validation results used during development from the final test results.
