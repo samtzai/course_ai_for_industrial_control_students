@@ -1,4 +1,4 @@
-# P4a (Part 2) - Machine Failure Prediction with AI4I 2020 (n03b) - Evaluation Questionnaire
+# Classification tutorial (Part 2) - Machine Failure Prediction with AI4I 2020 (n03b) - Evaluation Questionnaire
 
 - **Grupo:** ________________________________
 - **Nombres:** ________________________________
@@ -14,7 +14,7 @@ Entregad el cuestionario en formato `.md`, no PDF. Cuando una pregunta pida cifr
 - **Tutorial**: Imbalanced classification, PR/ROC curves and cost-based threshold with AI4I 2020
 
 ## 📋 Instructions
-This is the **second part of P4a** (the first part is the Iris quiz `n03_classification_quiz.md`). Run `n03b_ai4i_failure_classification.ipynb` completely. When a question asks for numbers, copy them from **your** run.
+This is the **second part of the classification tutorial** (the first part is the Iris quiz `n03_classification_quiz.md`). Run `n03b_ai4i_failure_classification.ipynb` completely. When a question asks for numbers, copy them from **your** run.
 
 ---
 

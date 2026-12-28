@@ -4,6 +4,21 @@ This repository is part of a course designed to provide students with the fundam
 
 Developed by [Artzai Picon](https://github.com/samtzai)
 
+## Course order 2026/27 (Técnicas Avanzadas de IA)
+
+| Practical | Where | Content |
+|---|---|---|
+| P1 | [`src/exercise_01`](./src/exercise_01/readme_exercise.md) | Learn a linear function |
+| P2 | [`src/exercise_02`](./src/exercise_02/readme_exercise.md) | Learn a non-linear function |
+| P3 | [`src/exercise_03`](./src/exercise_03/readme_exercise.md) | Learn a complex function |
+| P4a | [`src/exercise_04`](./src/exercise_04/readme_exercise.md) | Steel defects (NEU): fully connected network vs CNN, with and without data augmentation |
+| P4b | [`src/exercise_05`](./src/exercise_05/readme_exercise.md) | Steel defects (NEU): fine-tuning a pre-trained ResNet18 on the same split |
+| P5 | [`src/exercise_06`](./src/exercise_06/readme_exercise.md) | ECG shockable vs non-shockable: fully connected and 1D CNN (part a), LSTM/GRU and CNN + RNN (part b) |
+| P6 | [`notebooks/04_predictive_maintenance/02_unsupervised_anomaly`](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/) | Anomaly detection: notebooks n05 and n06 and their quizzes |
+| Challenge | [`src/project_2627`](./src/project_2627/project.md) | Course project |
+
+Exercises 7 and 8 (autoencoders) and exercises 9 and 10 (CIFAR-10) are optional.
+
 ## What's included
 
 This repository contains two main sections:
@@ -48,7 +63,7 @@ Every notebook is listed the same way: the notebook file, its quiz when there is
 | n10 | [Synthetic wine quality regression](./notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg.ipynb) | [quiz](./notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/05_supervised_classification_app/n10_wine_quality_reg.ipynb) |
 | n11 | [NASA C-MAPSS remaining useful life prediction](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb) | [quiz](./notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/04_predictive_maintenance/06_remaining_useful_life/n11_cmapss_rul_prediction.ipynb) |
 
-#### Steel defects classification (`06_steel_defects_classification/`), P6 (I)
+#### Steel defects classification (`06_steel_defects_classification/`), tutorial for P4a and P4b
 
 | Id | Notebook | Quiz | Colab |
 |---|---|---|---|
@@ -57,7 +72,7 @@ Every notebook is listed the same way: the notebook file, its quiz when there is
 | n14 | [NEU data augmentation](./notebooks/06_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) | [quiz](./notebooks/06_steel_defects_classification/n14_steel_defect_data_augmentation_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n14_steel_defect_neu_multiclass_augmentation.ipynb) |
 | n15 | [NEU ResNet18 transfer learning and fine-tuning](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) | [quiz](./notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_quiz.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samtzai/course_ai_for_industrial_control_students/blob/main/notebooks/06_steel_defects_classification/n15_steel_defect_neu_finetuning_resnet18.ipynb) |
 
-#### Reinforcement learning (`06_reinforcement_learning/`), P6 (II)
+#### Reinforcement learning (`06_reinforcement_learning/`)
 
 | Id | Notebook | Quiz | Colab |
 |---|---|---|---|
@@ -67,15 +82,16 @@ Every notebook is listed the same way: the notebook file, its quiz when there is
 
 ### Source code (`src/`)
 
-- [Exercise 1](./src/exercise_01/readme_exercise.md): Learn a linear function with PyTorch
-- [Exercise 2](./src/exercise_02/readme_exercise.md): Learn a non-linear function with PyTorch
-- [Exercise 3](./src/exercise_03/readme_exercise.md): Learn a complex function with PyTorch
-- [Exercise 4](./src/exercise_04/readme_exercise.md): Defibrillation detection from ECG (fully connected and CNN)
-- [Exercise 5](./src/exercise_05/readme_exercise.md): Defibrillation detection from ECG (LSTM/GRU, optionally combined with CNNs)
-- [Exercise 6](./src/exercise_06/readme_exercise.md): Image classification on CIFAR-10 (fully connected; baseline for exercise 7)
-- [Exercise 7](./src/exercise_07/readme_exercise.md): Image classification on CIFAR-10 (CNN, with and without data augmentation)
-- [Exercise 8](./src/exercise_08/readme_exercise.md): Convolutional autoencoder on CIFAR-10
-- [Exercise 9](./src/exercise_09/readme_exercise.md): Variational autoencoder on CIFAR-10
+- [Exercise 1](./src/exercise_01/readme_exercise.md): Learn a linear function with PyTorch (P1)
+- [Exercise 2](./src/exercise_02/readme_exercise.md): Learn a non-linear function with PyTorch (P2)
+- [Exercise 3](./src/exercise_03/readme_exercise.md): Learn a complex function with PyTorch (P3)
+- [Exercise 4](./src/exercise_04/readme_exercise.md): Steel surface defect classification on NEU (fully connected network vs CNN, with and without data augmentation) (P4a)
+- [Exercise 5](./src/exercise_05/readme_exercise.md): Fine-tuning a pre-trained ResNet18 on NEU steel defects (P4b)
+- [Exercise 6](./src/exercise_06/readme_exercise.md): Defibrillation detection from ECG (part a: fully connected and 1D CNN; part b: LSTM/GRU and CNN + RNN) (P5)
+- [Exercise 7](./src/exercise_07/readme_exercise.md): Convolutional autoencoder on CIFAR-10 (optional)
+- [Exercise 8](./src/exercise_08/readme_exercise.md): Variational autoencoder on CIFAR-10 (optional)
+- [Exercise 9](./src/exercise_09/readme_exercise.md): Image classification on CIFAR-10 (fully connected; baseline for exercise 10) (optional extra)
+- [Exercise 10](./src/exercise_10/readme_exercise.md): Image classification on CIFAR-10 (CNN, with and without data augmentation) (optional extra)
 - Utilities (`utils/`): [`prepare_ecg_data.py`](./src/utils/prepare_ecg_data.py) joins and extracts the ECG dataset.
 - Course project (`project_2627/`): see [project.md](./src/project_2627/project.md).
 - Exercise outputs go in `outs/exercise_XX/` (not `out/`). Submit each exercise as a zip containing `src/` and `outs/`, with the report in Markdown (`.md`, not PDF).
@@ -83,7 +99,8 @@ Every notebook is listed the same way: the notebook file, its quiz when there is
 ### Data (`data/`)
 
 - ECG datasets for biomedical signal processing.
-- Exercises 4 and 5 automatically join the two ECG zip fragments and extract `data/ecg/cut_pub_4sec.mat` on first use. Alternatively, run `python -m src.utils.prepare_ecg_data` from the repository root. In Colab, clone the repository first, change to its root with `%cd`, and run `!python -m src.utils.prepare_ecg_data`. Existing extracted data is reused; allow disk space for the archive and extracted file.
+- Exercise 6 automatically joins the two ECG zip fragments and extracts `data/ecg/cut_pub_4sec.mat` on first use. Alternatively, run `python -m src.utils.prepare_ecg_data` from the repository root. In Colab, clone the repository first, change to its root with `%cd`, and run `!python -m src.utils.prepare_ecg_data`. Existing extracted data is reused; allow disk space for the archive and extracted file.
+- NEU Surface Defect Database (steel defects) for exercises 4 and 5. It is downloaded automatically into `data/neu/` (ignored by git) the first time you run `uv run python -m src.exercise_04.dataset` or `uv run python -m src.exercise_05.dataset`.
 
 ### Configuration files
 
