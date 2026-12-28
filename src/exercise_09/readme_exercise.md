@@ -1,4 +1,4 @@
-# Exercise 9: Create a variational autoencoder for CIFAR-10 in PyTorch
+# Exercise 9 (optional): Create a Deep Learning Model for image classification in PyTorch with CIFAR-10 dataset
 
 - **Group:** ________________________________
 - **Names:** ________________________________
@@ -8,18 +8,18 @@ Grading criterion: the main focus is on understanding the concepts and explainin
 
 Submit this report in `.md` format, not PDF, in a zip containing `src/` and `outs/`. Save the outputs for this exercise in `outs/exercise_09/`.
 
+> Optional extra exercise (CIFAR-10). Not part of the mandatory practicals of Técnicas Avanzadas de IA 2026/27; the mandatory image-classification practicals (P4a, P4b) use the NEU steel defect dataset in `src/exercise_04` and `src/exercise_05`.
+
 Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are provided, they must adapt them to the task.
 
 ## Objective
 
-Develop a Variational deep autoencoder model that can compress and decompress images from CIFAR-10 dataset
+Develop a model that can classify images from CIFAR-10 dataset
 
-1) Take the autoencoder from previous exercise
-2) Add to your loss the variational loss of the VAE: $\mathcal{L} = \mathcal{L}_{recon} + \mathcal{L}_{KL}$
-3) Track the reconstruction loss and the KL loss
-4) Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics (which are the ones that are needed?)
-5) Use the decoder to generate synthetic images
+First use a model with fully connected layers.
+Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics including a confusion matrix
 
+Use your results as the baseline for the convolutional model in exercise 10.
 
 ## Task Formalization
 
@@ -96,11 +96,11 @@ Write your answer here
 
 ### Evaluation metrics
 
-Report your reconstruction and KL losses on train, validation and test data. Include the corresponding loss curves from `outs/exercise_09/`.
+Report your train, validation and test accuracy, precision, recall and F1-score as appropriate. Include your confusion matrix from `outs/exercise_09/` and explain the errors.
 
 ### Evaluation results
 
-Include and discuss your original, reconstructed and generated images.
+Include and discuss representative predictions or errors from your own results.
 
 ### Discussion of the results
 
@@ -120,7 +120,7 @@ You can include a table stating the changed parameters and the obtained results 
 
 Please answer the following questions. Include graphs if necessary. Store the graphs in the `outs/exercise_09` folder.
 
-### What differences did you find between the previous model and this one?
+### What accuracy and recall did your fully connected model achieve, and what errors appear in your confusion matrix?
 
 ### Does the model generalize well to new data?
 

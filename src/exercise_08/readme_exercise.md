@@ -1,4 +1,4 @@
-# Exercise 8: Create a Deep autoencoder in PyTorch with CIFAR-10 dataset
+# Exercise 8 (optional): Create a variational autoencoder for CIFAR-10 in PyTorch
 
 - **Group:** ________________________________
 - **Names:** ________________________________
@@ -8,17 +8,20 @@ Grading criterion: the main focus is on understanding the concepts and explainin
 
 Submit this report in `.md` format, not PDF, in a zip containing `src/` and `outs/`. Save the outputs for this exercise in `outs/exercise_08/`.
 
+> Optional exercise. Not part of the mandatory practicals of Técnicas Avanzadas de IA 2026/27.
+
 Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are provided, they must adapt them to the task.
 
 ## Objective
 
-Develop a deep autoencoder model that can compress and decompress images from CIFAR-10 dataset
+Develop a Variational deep autoencoder model that can compress and decompress images from CIFAR-10 dataset
 
-1) Create an encoder-decoder architecture. For the encoder part, use the convolutional architecture from exercise_07
-2) Set the autoencoder loss
-3) Use the encoder and decoder to train and evaluate a model to compress and decompress images
+1) Take the autoencoder from previous exercise
+2) Add to your loss the variational loss of the VAE: $\mathcal{L} = \mathcal{L}_{recon} + \mathcal{L}_{KL}$
+3) Track the reconstruction loss and the KL loss
 4) Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics (which are the ones that are needed?)
-5) Use the encoder of the autoencoder to train and evaluate a model to classify in CIFAR-10 dataset
+5) Use the decoder to generate synthetic images
+
 
 ## Task Formalization
 
@@ -95,11 +98,11 @@ Write your answer here
 
 ### Evaluation metrics
 
-Report your reconstruction loss on train, validation and test data and the classification metrics for the encoder-based classifier. Include your confusion matrix from `outs/exercise_08/`.
+Report your reconstruction and KL losses on train, validation and test data. Include the corresponding loss curves from `outs/exercise_08/`.
 
 ### Evaluation results
 
-Include and discuss examples of original and reconstructed images from your own results.
+Include and discuss your original, reconstructed and generated images.
 
 ### Discussion of the results
 

@@ -1,4 +1,4 @@
-# Exercise 7: Create a Deep Learning Model for image classification in PyTorch with CIFAR-10 dataset
+# Exercise 7 (optional): Create a Deep autoencoder in PyTorch with CIFAR-10 dataset
 
 - **Group:** ________________________________
 - **Names:** ________________________________
@@ -8,16 +8,19 @@ Grading criterion: the main focus is on understanding the concepts and explainin
 
 Submit this report in `.md` format, not PDF, in a zip containing `src/` and `outs/`. Save the outputs for this exercise in `outs/exercise_07/`.
 
+> Optional exercise. Not part of the mandatory practicals of Técnicas Avanzadas de IA 2026/27.
+
 Students implement `model.py`, `train.py`, and `evaluate.py`; when examples are provided, they must adapt them to the task.
 
 ## Objective
 
-Develop a model that can classify images from CIFAR-10 dataset
+Develop a deep autoencoder model that can compress and decompress images from CIFAR-10 dataset
 
-Train a model with convolutional layers and compare it with the fully connected model from exercise 6.
-Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics including a confusion matrix
-
-Compare training with and without data augmentation using the same train and validation split. What do your results show?
+1) Create an encoder-decoder architecture. For the encoder part, use the convolutional architecture from exercise_10 (optional CIFAR-10 CNN)
+2) Set the autoencoder loss
+3) Use the encoder and decoder to train and evaluate a model to compress and decompress images
+4) Create an evaluate.py file that evaluates the model and calculates and stores the evaluation metrics (which are the ones that are needed?)
+5) Use the encoder of the autoencoder to train and evaluate a model to classify in CIFAR-10 dataset
 
 ## Task Formalization
 
@@ -94,11 +97,11 @@ Write your answer here
 
 ### Evaluation metrics
 
-Report your train, validation and test accuracy, precision, recall and F1-score as appropriate. Include your confusion matrix from `outs/exercise_07/` and explain the errors.
+Report your reconstruction loss on train, validation and test data and the classification metrics for the encoder-based classifier. Include your confusion matrix from `outs/exercise_07/`.
 
 ### Evaluation results
 
-Include and discuss representative predictions or errors from your own results.
+Include and discuss examples of original and reconstructed images from your own results.
 
 ### Discussion of the results
 
@@ -118,7 +121,7 @@ You can include a table stating the changed parameters and the obtained results 
 
 Please answer the following questions. Include graphs if necessary. Store the graphs in the `outs/exercise_07` folder.
 
-### Compare your CNN accuracy, recall and confusion matrix with the fully connected model from exercise 6. What effect did augmentation have in your experiment?
+### What differences did you find between the previous model and this one?
 
 ### Does the model generalize well to new data?
 
