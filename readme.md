@@ -16,6 +16,7 @@ Developed by [Artzai Picon](https://github.com/samtzai)
 | P5 | [`src/exercise_06`](./src/exercise_06/readme_exercise.md) | ECG shockable vs non-shockable: fully connected and 1D CNN (part a), LSTM/GRU and CNN + RNN (part b) |
 | P6 | [`notebooks/04_predictive_maintenance/02_unsupervised_anomaly`](./notebooks/04_predictive_maintenance/02_unsupervised_anomaly/) | Anomaly detection: notebooks n05 and n06 and their quizzes |
 | Additional practical | [`src/exercise_11`](./src/exercise_11/readme_exercise.md) | Hieroglyph image classification. It was the course project (`src/project_2627`) in 2026/27 of the sister course "Aplicaciones de IA para Control Industrial" |
+| Challenge (group) | [`challenge_2627`](./challenge_2627/README.md) | Tennessee Eastman process: fault detection and diagnosis, with an optional MCP + local LLM bonus |
 
 Exercises 7 and 8 (autoencoders) and exercises 9 and 10 (CIFAR-10) are optional.
 
